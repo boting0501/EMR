@@ -1,0 +1,29 @@
+﻿@model List<_2024Demo.Controllers.PatientController.SymptomDiagnosisModel>
+
+@{
+    ViewData["Title"] = "診斷結果";
+}
+
+<h2>診斷結果</h2>
+
+@if (Model.Any())
+{
+    <div class="results-container">
+        @foreach (var item in Model)
+        {
+            <div class="result-item">
+                <h3>症狀：@item.Symptom</h3>
+                <p class="diagnosis">診斷：@item.PossibleDiagnosis</p>
+                <p class="recommendation">建議：@item.Recommendations</p>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <div class="no-results">查無資料</div>
+}
+
+@section Styles {
+    <link href="~/css/site.css" rel="stylesheet" />
+}

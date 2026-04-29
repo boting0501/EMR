@@ -1,0 +1,106 @@
+﻿html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+/* 增加一些間距和陰影效果 */
+form {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #007bff;
+}
+
+/* 改變查詢按鈕的顏色 */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+        border-color: #0056b3;
+    }
+
+
+body {
+    margin-bottom: 60px;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* 診斷結果區塊 */
+.results-container {
+    margin-top: 30px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* 支持表格水平滚动 */
+}
+
+/* 表格样式 */
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+    .results-table th,
+    .results-table td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .results-table th {
+        background-color: #007bff;
+        color: white;
+        font-size: 1.2rem;
+    }
+
+    .results-table td {
+        font-size: 2.5rem;
+    }
+
+    .results-table .diagnosis {
+        font-weight: bold;
+        color: #28a745;
+    }
+
+    .results-table .recommendation {
+        font-style: italic;
+        color: #dc3545;
+    }
+
+/* 無結果時的顯示 */
+.no-results {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #888888;
+    padding: 20px;
+}
+
