@@ -24,6 +24,13 @@ Frontend: HTML5, CSS3, JavaScript (jQuery), Bootstrap 5
 
 Database: MS SQL Server (採用 ADO.NET 存取)
 
+📥 如何執行此專案
+
+1. 將此專案 Clone 到本地端：`git clone https://github.com/boting0501/EMR.git`
+2. 使用 **Visual Studio*開啟專案。
+3. 建立sql server資料庫並連線。
+4. 點擊 `Https` 編譯並執行 App。
+
 操作影片: https://youtu.be/8dajhCneC4U
 <img width="1802" height="601" alt="螢幕擷取畫面 2026-04-30 013130" src="https://github.com/user-attachments/assets/51c4bd12-80ac-4bb4-bb5d-c952a4f3b9e9" />
 <img width="1920" height="1080" alt="螢幕擷取畫面 2026-04-30 013118" src="https://github.com/user-attachments/assets/fd14c8d5-7e92-4a8f-9c18-69457c7df099" />
