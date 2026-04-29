@@ -31,6 +31,7 @@ Database: MS SQL Server (採用 ADO.NET 存取)
 3. 建立sql server資料庫並連線。
 4. 點擊 `Https` 編譯並執行 App。
 
+程式碼位於2024Demo裡的Model、View以及Controller
 操作影片: https://youtu.be/8dajhCneC4U
 <img width="1802" height="601" alt="螢幕擷取畫面 2026-04-30 013130" src="https://github.com/user-attachments/assets/51c4bd12-80ac-4bb4-bb5d-c952a4f3b9e9" />
 <img width="1920" height="1080" alt="螢幕擷取畫面 2026-04-30 013118" src="https://github.com/user-attachments/assets/fd14c8d5-7e92-4a8f-9c18-69457c7df099" />
